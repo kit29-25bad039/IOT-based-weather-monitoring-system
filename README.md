@@ -73,7 +73,7 @@ Your code combines 4 main ideas:
 
 🏭 Real-World Equivalent
 
-Your program is similar to systems used in:
+ program is similar to systems used in:
 
 🏥 Patient monitoring (body temperature alerts)
 🌦️ Weather monitoring stations
